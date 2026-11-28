@@ -14,7 +14,7 @@
   "devDependencies": {
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": "v26.13.1"
   },
   "files": [
     "index.js",
